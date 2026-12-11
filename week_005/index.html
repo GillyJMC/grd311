@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ford | Escape</title>
+
+    <style> 
+    html,body{
+        margin:0;
+    }
+
+
+    .hero{
+        background-image: url(img/Ford_Landing.png);
+        background-repeat: no-repeat;
+        background-position: center center;
+        background-size: cover;
+        min-height: 100vh;
+        color: white;
+        position: relative;
+    }
+
+    nav{
+        display: flex;
+        justify-content:space-between;
+        
+    }
+
+    nav>ul>li {
+        text-decoration: none;
+        list-style-type: none;
+        display: inline;
+        text-transform: uppercase;
+        
+    }
+
+    .search::before{
+        content:url("img/search.png");
+    }
+    .map::before{
+        content:url("img/map.png");
+    }
+    .user::before{
+        content:url("img/account.png");
+    }
+    .lang::before{
+        content:url("img/globe.png");
+        margin-right: 25px;
+        margin-left: 25px;
+    }
+
+    .hero-info{
+        position:inherit;
+        min-height: 144px;
+        width:400px;
+        /*border:1px solid white;*/
+        top:460px;
+        left:40px;
+    }
+
+    .hero-info>h3>a{
+        text-decoration: none;
+        color: white;
+        text-transform: uppercase;
+    }
+
+    .hero-info>ul>li{
+        list-style-type: none;
+        display: inline;
+        margin:10px;
+        /*background-color: blue;*/
+        border:1px solid white;
+        padding:15px;
+        border-radius:30px;
+        margin:10px;
+    }
+    
+    </style>
+
+
+</head>
+<body>
+    <main>
+        <div class="hero">
+            <nav>
+                <ul>
+                    <li><img src="./img/FordOval.png" alt=""></li>
+                    <li>vehicels</li>
+                    <li>shop</li>
+                    <li>support &amp; service</li>
+                    <li>ford pro solutions</li>
+                </ul>
+                <ul>
+                <li><span class="search"></span></li>
+                <li><span class="map"></span>locate dealer</li>
+                <li><span class="user"></span></li>
+                <li><span class="lang"></span></li>
+                </ul>
+            </nav>
+
+
+
+            <div class="hero-info">
+                2026
+                <h1>Escape</h1><sup>®</sup>
+                <h2>starting at $30,350</h2><sup>1</sup>
+                <h3><a href="#">details</a></h3>
+                <ul>
+                    <li>search inventory</li>
+                    <li>2026 escape</li>
+                </ul>
+            </div>
+
+        </div>
+
+
+        <div class="product-info">
+        </div>
+
+
+
+    </main>
+</body>
+</html>
